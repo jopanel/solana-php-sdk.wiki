@@ -102,8 +102,6 @@ $block = new Block($rpc);
 $transaction = new Transaction($rpc);
 ```
 
-### Methods
-
 ## `getAccountInfo` <a name="getaccountinfo"></a>
 
 ### What is `getAccountInfo`?
