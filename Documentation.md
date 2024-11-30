@@ -110,7 +110,7 @@ The `getAccountInfo` RPC method retrieves detailed information about an account,
 
 - **RPC Method:** `getAccountInfo`
 - **Parameters:**
-  - **`account`** (string): The public key of the account to query (Base58 or hex/public wallet string).
+  - **`account`** (string): The public key of the account to query (Base58 or public wallet string).
   - **Optional Parameters (array):**
     - `commitment` (string): Specifies the state of the ledger to query (e.g., `finalized`, `confirmed`, or `processed`).
     - `encoding` (string): Specifies how to encode the account data (e.g., `base64`, `jsonParsed`).
